@@ -5,8 +5,8 @@
 | **Platform** | Hack The Box |
 | **OS** | Linux |
 | **Difficulty** | Easy |
-| **Release / Retired** | YYYY-MM-DD |
-| **Date solved** | YYYY-MM-DD |
+| *Retired* | 
+| **Date solved** | 2026-12-10 |
 | **IP** | 10.129.198.51 |
 
 ## Summary
