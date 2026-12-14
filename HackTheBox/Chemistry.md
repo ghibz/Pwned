@@ -5,7 +5,7 @@
 | **Platform** | Hack The Box |
 | **OS** | Linux |
 | **Difficulty** | Easy |
-| **Release | 19.10.2024 |
+| **Release** | 19.10.2024 |
 | **Date solved** | 14.12.2026 |
 | **IP** | `10.129.231.170` |
 
